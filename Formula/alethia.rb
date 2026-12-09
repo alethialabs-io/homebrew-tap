@@ -5,13 +5,13 @@
 class Alethia < Formula
   desc "Alethia CLI for managing infrastructure configurations."
   homepage "https://github.com/alethialabs-io/alethia-cli"
-  version "0.16.0"
+  version "0.16.1"
   license "AGPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/alethialabs-io/alethia-cli/releases/download/v0.16.0/alethia_Darwin_x86_64.tar.gz"
-      sha256 "df8e06a030163b4bd15a21680f843bfbed40917c4fe067aa94fdc48dca70d552"
+      url "https://github.com/alethialabs-io/alethia-cli/releases/download/v0.16.1/alethia_Darwin_x86_64.tar.gz"
+      sha256 "4fd29483a9a74e8172f3e23ad24e17427dda15c73de83d97a9df14610c9931de"
 
       define_method(:install) do
         bin.install "alethia"
@@ -22,8 +22,8 @@ class Alethia < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/alethialabs-io/alethia-cli/releases/download/v0.16.0/alethia_Darwin_arm64.tar.gz"
-      sha256 "6d5800903877a70aa799e8d9909396333c0ccec21f9de5ac9703bc1ced286640"
+      url "https://github.com/alethialabs-io/alethia-cli/releases/download/v0.16.1/alethia_Darwin_arm64.tar.gz"
+      sha256 "731d7243e51df821a44551540076cc0ad90a646cda010784a11518ec19a96645"
 
       define_method(:install) do
         bin.install "alethia"
@@ -37,8 +37,8 @@ class Alethia < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alethialabs-io/alethia-cli/releases/download/v0.16.0/alethia_Linux_x86_64.tar.gz"
-      sha256 "7ca593c39021fba1a531fa3166656b5ecb457d316fe38a2925f8f3a4f06aeeb7"
+      url "https://github.com/alethialabs-io/alethia-cli/releases/download/v0.16.1/alethia_Linux_x86_64.tar.gz"
+      sha256 "94ecae6f719003dd79e1b132f24f9aaec4608c28f90d0494430b448480d40bae"
       define_method(:install) do
         bin.install "alethia"
         bash_completion.install "completions/alethia.bash" => "alethia"
@@ -48,8 +48,8 @@ class Alethia < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alethialabs-io/alethia-cli/releases/download/v0.16.0/alethia_Linux_arm64.tar.gz"
-      sha256 "34031ed2a15052041e8af7a30cdd2e10aad2ce85df610b574631ebcf94bed3c2"
+      url "https://github.com/alethialabs-io/alethia-cli/releases/download/v0.16.1/alethia_Linux_arm64.tar.gz"
+      sha256 "f93efb913fa6569b70166732cffc0285818a5f2e4252d599d24675382f481fcc"
       define_method(:install) do
         bin.install "alethia"
         bash_completion.install "completions/alethia.bash" => "alethia"
